@@ -1,0 +1,6 @@
+{
+  "name": "Self Study",
+  "description": "Voice and text study assistant powered by ElevenLabs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
